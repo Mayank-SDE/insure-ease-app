@@ -8,3 +8,4 @@ insure-ease-backend-nodejs/.env
 *.suo
 *.userosscache
 *.sln.docstates
+node_modules/
